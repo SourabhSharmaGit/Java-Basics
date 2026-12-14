@@ -1,0 +1,12 @@
+New repository:
+git init
+git clone "past new repository code"
+git add .
+git commit -"initial commit"
+git push
+
+To update repository:
+git init
+git add .
+git commit -"done"
+git push

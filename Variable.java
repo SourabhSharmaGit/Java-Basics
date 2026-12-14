@@ -1,8 +1,8 @@
 /*	
 Variable
-	1. local variable ----> inside Method
-	2. static/ class ----> inside the class and outside the Method, with static keyword
-	3. non static / instance variable ----> inside the class and outside the Method
+	1. local variable ----> inside Method body, it can called directly in that method.
+	2. non static / instance variable ----> inside the class but outside the Method, instance variale should be called by object of that class.
+	3. static/ class ----> inside the class and outside the Method, with static keyword, static variable is called by class name and directly.
 
 	note : 	1. static method ke andar non static variable nahi call hoga
 		2. static variable is accessible in both static and non-static method
@@ -20,16 +20,16 @@ public class Variable{
 	
 	System.out.println("Local = "+ c);
 	System.out.println("Static = "+ b);
-      //System.out.println("non Static"+ a);
 
-	// to access non static variable in static method using object creation of class
+
+	// to access instance variable in static method using object creation of class
 	
 	Variable obj = new Variable();
 
 	Variable oo = new Variable();
 
-	System.out.println("non Static (obj): "+ obj.a);
-	System.out.println("non Static (oo): "+ oo.a);	
+	System.out.println("instance (obj): "+ obj.a);
+	System.out.println("instance (oo): "+ oo.a);	
 
 	System.out.println("---------------------------");
 	
@@ -44,11 +44,10 @@ public class Variable{
 	obj.a = 99999;
 	oo.a = 11111;
 	
-	/*System.out.println("static - direct = "+ a);
-	System.out.println("ststic - with class = "+ Variable.a);
-	System.out.println("static - with obj = "+ obj.a);
-	System.out.println("static - with obj = "+ oo.a);
-*/
+	
+	System.out.println("instance - with obj = "+ obj.a);
+	System.out.println("instance - with obj = "+ oo.a);
+
 
 	System.out.println("---------------------------");
 	

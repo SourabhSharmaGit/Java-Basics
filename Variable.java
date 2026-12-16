@@ -2,7 +2,7 @@
 Variable
 	1. local variable ----> inside Method body, it can called directly in that method.
 	2. non static / instance variable ----> inside the class but outside the Method, instance variale should be called by object of that class.
-	3. static/ class ----> inside the class and outside the Method, with static keyword, static variable is called by class name and directly.
+	3. static/ class ----> inside the class and outside the Method, with static keyword, static variable is called by class name and directly or with obj
 
 	note : 	1. static method ke andar non static variable nahi call hoga
 		2. static variable is accessible in both static and non-static method
